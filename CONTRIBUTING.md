@@ -28,6 +28,7 @@ Make a new repository from the layout every tool here already uses:
 | `install.ps1` | copies the add-in into Fusion's AddIns folder. List every file the add-in needs. |
 | `tests/` | offline tests that run with `py -3.10`, against a stub of the Fusion API where they need one |
 | `resources/` | 16, 32 and 64 px icons |
+| `psi_tab.py` | the shared PSI tab, copied unchanged from this repository. The shell calls `psi_tab.place(ui, cmd_def, group)` on start and `psi_tab.unplace(ui, cmd_id)` on stop; groups are `mesh`, `fit`, `surface`, `implant`, `output`. |
 | `README.md` | with a **How to use** section a resident can follow without reading code |
 | `LICENSE` | MIT |
 

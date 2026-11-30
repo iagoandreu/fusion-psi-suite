@@ -8,7 +8,7 @@
 # folder. Running it again updates everything. Restart Fusion afterwards.
 
 param(
-    [string]$Dest = (Join-Path $HOME 'Documents\fusion-psd-suite-tools'),
+    [string]$Dest = (Join-Path $HOME 'Documents\fusion-psi-suite-tools'),
     [string[]]$Only = @(),
     [string]$Owner = 'iagoandreu'
 )
@@ -56,7 +56,7 @@ $needPy = @($tools | Where-Object { $_.python } | ForEach-Object { $_.name })
 if ($needPy.Count -gt 0) {
     Write-Host ""
     Write-Host "== External Python (needed by: $($needPy -join ', '))"
-    $check = 'import numpy, scipy, trimesh, pyvista, shapely, gmsh, pynanoinstantmeshes, pymeshlab'
+    $check = 'import numpy, scipy, trimesh, pyvista, shapely, gmsh, pynanoinstantmeshes, pymeshlab, manifold3d'
     $ok = $false
     if (Get-Command py -ErrorAction SilentlyContinue) {
         try {

@@ -12,3 +12,4 @@ open3d
 contourpy
 matplotlib
 pymeshlab
+manifold3d
