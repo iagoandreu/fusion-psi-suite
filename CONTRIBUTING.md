@@ -4,6 +4,34 @@ Every tool is its own repository and its own Fusion add-in, so one can be fixed,
 installed or dropped without touching the others. This repository only lists them
 (`tools.json`), installs them (`install_all.ps1`) and explains how they fit together.
 
+## Running it locally
+
+1. Install Autodesk Fusion and, for the tools that do heavier maths, a 64-bit
+   Python 3.10 or newer with the packages in `requirements.txt`:
+
+   ```
+   py -3.10 -m pip install -r requirements.txt
+   ```
+
+   Fusion's own Python has no numpy, so those tools run their engine in this
+   interpreter. Tools that need nothing extra work without it.
+2. On Windows, download and install every tool in one go:
+
+   ```
+   powershell -ExecutionPolicy Bypass -File install_all.ps1
+   powershell -ExecutionPolicy Bypass -File install_all.ps1 -Only axis-cylinder,bone-guide
+   ```
+
+   Each tool is cloned (or pulled) into `Documents\fusion-psi-suite-tools` and its
+   own `install.ps1` copies it into Fusion's AddIns folder. Running it again updates
+   everything. Restart Fusion afterwards.
+3. To work on one tool, clone its repository instead and follow its own
+   `CONTRIBUTING.md`; on macOS, add the cloned folder with **Utilities > Add-Ins >
+   Scripts and Add-Ins > +**.
+
+Every repository's default branch is protected: changes, the author's included, go
+through a pull request.
+
 ## Fixing or improving a tool
 
 1. Open an issue on that tool's repository saying what went wrong, with the Fusion
