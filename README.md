@@ -19,7 +19,6 @@ lists them, installs them together, and explains where each fits.
 | | [Intersection Sketch](https://github.com/iagoandreu/intersection-sketch) | The contour where two bodies meet, as an editable fitted spline. | no |
 | | [Alpha Shape](https://github.com/iagoandreu/alpha-shape) | A lofted solid envelope round several bodies (pins, screws, drill sleeves), gaps closed with round arcs. | yes |
 | Grow the device | [Bone Guide](https://github.com/iagoandreu/bone-guide) - **Guide Base** | The guide base inside the curve: one surface fitted to the bone, thickened with a measured clearance, rounded rim and contact edge, round and pentagonal drill tubes with their holes. | yes |
-| | [Outline Patch](https://github.com/iagoandreu/outline-patch) | Cuts the bone surface inside a closed 3D outline exactly and thickens it into a new body, with an optional rounded rim. | yes |
 | Plan the reconstruction | [Osteotomy Planner](https://github.com/iagoandreu/osteotomy-planner) | Corrective osteotomy in one dialog: the rigid move between the fragment's initial and final position, screws planned in the final position and drills kept in sync in the initial one, and the whole pre-op bone (for the guide) and the post-op reconstruction (for the implant) stored for the next steps. | no |
 | | [Fibula Planner](https://github.com/iagoandreu/fibula-planner) | Fibula free flap for mandible reconstruction: segments, cut planes and saw kerf planned live, each piece shown in the leg and at the jaw in the same colour. | yes |
 | Screw and pin trajectories | [Axis Cylinder](https://github.com/iagoandreu/axis-cylinder) | A cylinder along a direction read off the model - a fitted plane normal, an edge or axis, a cylindrical face, a cylinder fitted to a scanned surface - placed where it is on screen. | no |
@@ -63,7 +62,7 @@ Their repositories stay for reference but are not installed by `install_all.ps1`
    screws, and opens Guide Base on the right bone (**Fibula Planner** for a mandible).
 5. Draw where the guide touches the bone: **Bone Curve**, **Intersection Sketch**
    (where two bodies meet) or **Alpha Shape** (an envelope round the drills).
-6. Grow the guide or the implant: **Guide Base** or **Outline Patch**.
+6. Grow the guide or the implant: **Guide Base**.
 7. Add the trajectories: **Axis Cylinder** for screws and pins, **Fit Primitives**
    when the direction comes from a scanned surface. Subtract them for holes.
 8. **Lattice** for porous or lightweight regions; **Polygon Trim** to cut a region away.
