@@ -4,6 +4,7 @@
   {"name": "Osteotomy Planner",   "repo": "osteotomy-planner", "python": false},
   {"name": "Fibula Planner",      "repo": "fibula-planner", "python": true},
   {"name": "Bone Guide",          "repo": "bone-guide", "python": true},
+  {"name": "Clearance Cut",       "repo": "clearance-cut", "python": false},
   {"name": "Intersection Sketch", "repo": "intersection-sketch", "python": false},
   {"name": "Alpha Shape",         "repo": "alpha-shape", "python": true},
   {"name": "Axis Cylinder",       "repo": "axis-cylinder", "python": false},
